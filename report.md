@@ -1,197 +1,281 @@
 # arXiv alert report
 
-- Generated: 2026-12-03 05:23 UTC
-- Window: papers published since 2026-12-02 05:23 UTC
-- Matches: 16
+- Generated: 2026-12-04 06:10 UTC
+- Window: papers published since 2026-12-03 06:10 UTC
+- Matches: 23
 
-## 1. Entanglement-enhanced multimode boson bunching
+## 1. Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator
 
-- arXiv: `2612.04308v1`
-- Published: 2026-12-02 18:39 UTC
-- Authors: Léo Pioge, Nicolas J. Cerf, Leonardo Novo
-- Categories: quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.04308v1) | [pdf](https://arxiv.org/pdf/2612.04308v1)
+- arXiv: `2612.06317v1`
+- Published: 2026-12-03 18:59 UTC
+- Authors: Chan Bin Bark, Yoonil Koo, Kwang Jun Ahn, Youngsun Han, Sangmo Cheon, Youngseok Kim et al.
+- Categories: quant-ph, cond-mat.str-el
+- Links: [abs](https://arxiv.org/abs/2612.06317v1) | [pdf](https://arxiv.org/pdf/2612.06317v1)
 - Score: 4
 - Keyword hits: title=['entanglement'] abstract=['entanglement']
 
-Boson bunching is a paradigmatic signature of quantum interference and is typically maximal when photons are indistinguishable in all internal degrees of freedom. This is exemplified by the seminal Hong-Ou-Mandel experiment, in which two identical photons always exit a balanced beam splitter in the same mode. Accordingly, in multiphoton experiments, the probability that all photons exit an interferometer within a given subset of modes has been viewed as a potential experimental witness of indistinguishability, which may be suited for validating large-scale quantum interferometry experiments.…
+Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the…
 
-## 2. Disentanglement speed in disordered spin chains under single-site measurements
+## 2. Low-entanglement tensor-network reservoir computing with memory provided by width
 
-- arXiv: `2612.04256v1`
-- Published: 2026-12-02 18:01 UTC
-- Authors: Lan Mi, Madhumita Sarkar, Ralph Jason Costales, Sougato Bose, Roopayan Ghosh
+- arXiv: `2612.06309v1`
+- Published: 2026-12-03 18:59 UTC
+- Authors: Ryo Sakai, Kohei Suzuki
+- Categories: quant-ph, cs.LG
+- Links: [abs](https://arxiv.org/abs/2612.06309v1) | [pdf](https://arxiv.org/pdf/2612.06309v1)
+- Score: 4
+- Keyword hits: title=['entanglement'] abstract=['entanglement']
+
+We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which follows the singular value decomposition after each two-site gate, the TNRC with $χ\geq 2$ is chaotic in all our tests and thus does not forget its initial condition; \textit{i.e.} it lacks the…
+
+## 3. Compressibility of randomized quantum measurement records reveals entanglement and criticality
+
+- arXiv: `2612.06300v1`
+- Published: 2026-12-03 18:58 UTC
+- Authors: Zahra Farahmand, Nicola Togni, Anna Dawid, Juan Carrasquilla
 - Categories: quant-ph, cond-mat.dis-nn
-- Links: [abs](https://arxiv.org/abs/2612.04256v1) | [pdf](https://arxiv.org/pdf/2612.04256v1)
+- Links: [abs](https://arxiv.org/abs/2612.06300v1) | [pdf](https://arxiv.org/pdf/2612.06300v1)
 - Score: 4
 - Keyword hits: title=['entanglement'] abstract=['entanglement']
 
-Local quantum measurements offer a way to intervene in many-body dynamics without modifying the Hamiltonian. We study a disordered Heisenberg chain in which a single edge spin is repeatedly subjected to nonselective projective measurements in the $X$ or $Z$ basis, and compare each monitored evolution with a matched unmeasured one. The measurements suppress the half-chain logarithmic negativity and we ask how fast this disentanglement proceeds. We find that the speed of disentanglement depends nonmonotonically on the measurement interval: it is slowest for very frequent measurements, which…
+Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but remain challenging to evaluate in large systems. Randomized measurement protocols offer an experimentally accessible route to probing quantum correlations and entanglement measures. Here, we take a complementary perspective and investigate what classical information-theoretic properties of randomized measurement records reveal about the underlying quantum state. We focus on the Shannon entropy of…
 
-## 3. A study of entanglement among particle momenta, II: $Z$ bosons, top quarks and jets at the LHC
+## 4. Universality of Entanglement Purification
 
-- arXiv: `2612.03829v1`
-- Published: 2026-12-02 13:34 UTC
-- Authors: Marco Fabbrichesi, Roberto Floreanini, Luca Marzola
-- Categories: hep-ph, hep-ex, quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.03829v1) | [pdf](https://arxiv.org/pdf/2612.03829v1)
-- Score: 4
-- Keyword hits: title=['entanglement'] abstract=['entanglement']
-
-The momenta of the particles produced in a collision are quantum variables, and the $S$ matrix predicts that they are entangled. We study this entanglement at the LHC by means of hemispherical projections, which discretize the momentum state of each particle pair into a two-qubit state that we compute at leading order. The decay $H\to ZZ^*$ gives a Bell state for any choice of hemispheres. In top-quark pair production, with hemispheres transverse to the beam, gluon fusion gives a Bell state and quark--antiquark annihilation a mixture of two Bell states, so that the state of the pair is…
-
-## 4. Electronic escape and conditional entanglement in models of diatomic molecules under rapid nuclear forcing
-
-- arXiv: `2612.03753v1`
-- Published: 2026-12-02 12:39 UTC
-- Authors: Daniel Vieira
+- arXiv: `2612.06288v1`
+- Published: 2026-12-03 18:55 UTC
+- Authors: Allen Zang, Xinan Chen, Eric Chitambar, Martin Suchara, Tian Zhong
 - Categories: quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.03753v1) | [pdf](https://arxiv.org/pdf/2612.03753v1)
+- Links: [abs](https://arxiv.org/abs/2612.06288v1) | [pdf](https://arxiv.org/pdf/2612.06288v1)
 - Score: 4
 - Keyword hits: title=['entanglement'] abstract=['entanglement']
 
-How does electronic history shape entanglement in diatomic molecules undergoing electron escape? We address this question in one-dimensional models of H$_2$ and LiH, where a prescribed sinusoidal variation of the internuclear separation drives electronic excitation and escape. We track the probability of finding both electrons in the molecular region and analyze the corresponding conditional electronic state. This state departs substantially from the instantaneous ground state before that probability decreases appreciably. Successive cycles yield different conditional entanglement entropies…
+Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones. EPPs are thus an essential primitive for resource state preparation in fault-tolerant quantum information processing. Although commonly assumed, identical copies of noisy input state is almost never justified in reality. The potential heterogeneity among the multiple input states poses a natural and important question: can EPPs guarantee that the successful output state always has no lower fidelity than all input states, i.e. can EPPs be universal? Despite the importance, only…
 
-## 5. Entanglement cost of simulating qubit channels
+## 5. Interpretability in Quantum Machine Learning
 
-- arXiv: `2612.03467v1`
-- Published: 2026-12-02 09:22 UTC
-- Authors: Kun Fang
+- arXiv: `2612.06245v1`
+- Published: 2026-12-03 18:40 UTC
+- Authors: Michael Montgomery, Sonika Johri
+- Categories: quant-ph
+- Links: [abs](https://arxiv.org/abs/2612.06245v1) | [pdf](https://arxiv.org/pdf/2612.06245v1)
+- Score: 4
+- Keyword hits: title=['quantum machine learning'] abstract=['quantum machine learning']
+
+Despite the success of machine learning methods in building powerful predictive models, their interpretability can be significantly limited. In this work, we construct circuits for Fourier sampling of approximate quantum classifiers that work on data where both the input and the output are encoded as binary strings. Under a gauge invariance assumption on the distribution of trained unitaries, we show that the bias and variance of Fourier sampling probabilities across independent training runs are governed by the Hilbert space dimension of the feature register and the indecisiveness of the…
+
+## 6. Quantum entropies violate classical entropy inequalities without entanglement
+
+- arXiv: `2612.06097v1`
+- Published: 2026-12-03 17:18 UTC
+- Authors: Marco Fanizza
 - Categories: quant-ph, cs.IT
-- Links: [abs](https://arxiv.org/abs/2612.03467v1) | [pdf](https://arxiv.org/pdf/2612.03467v1)
+- Links: [abs](https://arxiv.org/abs/2612.06097v1) | [pdf](https://arxiv.org/pdf/2612.06097v1)
 - Score: 4
 - Keyword hits: title=['entanglement'] abstract=['entanglement']
 
-We determine the entanglement cost of simulating an arbitrary qubit-to-qubit channel. The adaptive sequential cost equals the parallel cost, and both are given by the entanglement of formation of the normalized Choi state. We construct an exact one-way protocol for a single use from Wootters' decomposition of the Choi state into pure states of equal concurrence. Their common Schmidt coefficients specify a shared pure resource of minimum entanglement of formation for exact simulation. Preparing copies of this resource by entanglement dilution gives an error bound uniform over all adaptive…
+We show that there exist fully separable states whose entropy vectors cannot be approximated arbitrarily well by classical entropy vectors. We prove the separation by exhibiting a fully separable state that violates a balanced classical entropy inequality, disproving the conjecture of Cadney, Linden and Winter. One approach to proving the separation uses the relation between quantum conditioning and polymatroid duality: we show, by purification, that a classical violation of the formal dual of a balanced inequality gives a violation of the corresponding quantum-conditioned inequality, and…
 
-## 6. Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Data Centers: An Efficiency Analysis and Cost Assessment
+## 7. Finite-time detectability of gravity-induced entanglement in a laser interferometer
 
-- arXiv: `2612.04207v1`
-- Published: 2026-12-02 17:30 UTC
-- Authors: Grzegorz Lukasz Tatkowski, Matthew Dubiel, Matthew Ian Hollister, David Kendellen, Benjamin Alldritt, Yao Lu et al.
-- Categories: quant-ph, physics.app-ph
-- Links: [abs](https://arxiv.org/abs/2612.04207v1) | [pdf](https://arxiv.org/pdf/2612.04207v1)
-- Score: 3
-- Keyword hits: title=['quantum computing'] abstract=[]
+- arXiv: `2612.06073v1`
+- Published: 2026-12-03 17:00 UTC
+- Authors: Kosei Hatakeyama
+- Categories: quant-ph, gr-qc
+- Links: [abs](https://arxiv.org/abs/2612.06073v1) | [pdf](https://arxiv.org/pdf/2612.06073v1)
+- Score: 4
+- Keyword hits: title=['entanglement'] abstract=['entanglement']
 
-As efforts to realize large-scale fault-tolerant universal quantum computers continue, significant challenges are emerging pertaining to low temperature cryogenic infrastructure. In particular, the precooling of 3He/4He dilution refrigerators to liquid helium temperatures using present cryocooler technology appears increasingly unattractive at future superconducting qubit-based quantum data center scales. These limitations are examined here, and the use of widely demonstrated and commercially available helium cryogenic plant technology as an alternative to conventional cryocooler-based…
+Gravity-induced entanglement offers a way to probe the quantum nature of gravity. We simulate homodyne measurements of two interferometer mirrors to test whether stronger stationary entanglement is easier to detect in a given measurement time. With a reconstruction based on causal and anti-causal Wiener filters, the detection rate after three million seconds is 86.0% for phase measurement at 30nW and 83.0% for the entanglement-enhancing angle at 60nW. Raising the power from 60 to 500nW and retuning the angle more than quadruples the stationary logarithmic negativity, while the detection rate…
 
-## 7. An Efficient, Universal and Scalable Quantum Compiler
+## 8. Intraparticle Entanglement in a free electron and underlying algebra with structure functions
 
-- arXiv: `2612.04231v1`
-- Published: 2026-12-02 17:47 UTC
-- Authors: Tao Zhang, Linghui Chen, Hui Zhai
+- arXiv: `2612.05619v1`
+- Published: 2026-12-03 12:54 UTC
+- Authors: P. Dasgupta, D. Gangopadhyay
 - Categories: quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.04231v1) | [pdf](https://arxiv.org/pdf/2612.04231v1)
+- Links: [abs](https://arxiv.org/abs/2612.05619v1) | [pdf](https://arxiv.org/pdf/2612.05619v1)
+- Score: 4
+- Keyword hits: title=['entanglement'] abstract=['entanglement']
+
+Using Dirac wavefunctions and without inducing any interactions, we show that for the free electron (positron) there is no intraparticle entanglement for momentum $p=0$. For $p\neq 0$, momentum and spin degrees of freedom are always entangled. An analogue of the Bell- Clauser Horne Shimoney Holt correlator for intraparticle entanglement, $\mathscr{C}(p)$, satisfies $2\leq\mathscr{C}(p) < 2\sqrt 2$. For $p=0$ (not entangled), $\mathscr{C}(p)= 2$. $\mathscr{C}(p) > 2$ for $p\neq 0$ (entangled). We predict that $\mathscr{C}(p)$ can never equal $2\sqrt 2$, i.e. there can never be maximal…
+
+## 9. A noise-robust implementation of time-reversal Krylov quantum diagonalization
+
+- arXiv: `2612.05534v1`
+- Published: 2026-12-03 11:51 UTC
+- Authors: Jesús Cobos, Adam Byrne, Joana Fraxanet, Nicola Mariella, Enrique Rico, Sergiy Zhuk
+- Categories: quant-ph
+- Links: [abs](https://arxiv.org/abs/2612.05534v1) | [pdf](https://arxiv.org/pdf/2612.05534v1)
+- Score: 4
+- Keyword hits: title=['krylov'] abstract=['krylov']
+
+Krylov quantum diagonalization methods have emerged as a promising use case for quantum computers. However, many existing implementations pose challenges on near-term quantum hardware due to their instability in noisy settings and the need for controlled operations. We implement the recently developed Krylov Time Reversal (KTR) algorithm on ibm_basquecountry and develop efficient, data-driven thresholding and denoising techniques that considerably improve the method's quality and stability in realistic settings. Moreover, these approaches extend to any KQD algorithm for ground state energy…
+
+## 10. Quantum Private Queries in Entanglement Routing Protocols
+
+- arXiv: `2612.05522v1`
+- Published: 2026-12-03 11:44 UTC
+- Authors: Salvatore F. E. Oliviero, Silvia Onofri, Vittorio Giovannetti
+- Categories: quant-ph, cs.CR
+- Links: [abs](https://arxiv.org/abs/2612.05522v1) | [pdf](https://arxiv.org/pdf/2612.05522v1)
+- Score: 4
+- Keyword hits: title=['entanglement'] abstract=['entanglement']
+
+Quantum networks can connect users without direct links by distributing entanglement through intermediate nodes. These nodes, however, may learn the intended destination when a connection is requested. Here we introduce a quantum-private-query protocol that establishes Bell pairs with a chosen client through an untrusted router or repeater while making attempts to learn the destination detectable. The protocol uses two plain queries and one superposed query in a secret order, testing one plain reply and retaining the other as output. We show that, for each destination, the probability of…
+
+## 11. Second-order classical capacity of entanglement-breaking quantum channels
+
+- arXiv: `2612.05246v1`
+- Published: 2026-12-03 08:34 UTC
+- Authors: Zhiwei Song, Kun Fang
+- Categories: quant-ph
+- Links: [abs](https://arxiv.org/abs/2612.05246v1) | [pdf](https://arxiv.org/pdf/2612.05246v1)
+- Score: 4
+- Keyword hits: title=['entanglement'] abstract=['entanglement']
+
+A central question in quantum information theory is whether entangled encoding improves classical communication. For entanglement-breaking (EB) channels, Shor proved the additivity of the Holevo information, thereby providing a single-letter characterization of the classical capacities. We establish the second-order expansion of the classical capacity at fixed error tolerance for every finite-dimensional memoryless EB channel, allowing arbitrary entangled codewords and collective decoding. Our result shows that entangled encoding offers no advantage at second order. We also construct an EB…
+
+## 12. Sampling from Pauli Representations of Quantum States
+
+- arXiv: `2612.06260v1`
+- Published: 2026-12-03 18:47 UTC
+- Authors: Michele Minervini, Josh Goldman, Mark M. Wilde, Zoë Holmes, Manuel S. Rudolph
+- Categories: quant-ph, physics.comp-ph
+- Links: [abs](https://arxiv.org/abs/2612.06260v1) | [pdf](https://arxiv.org/pdf/2612.06260v1)
+- Score: 1
+- Keyword hits: title=[] abstract=['krylov']
+
+Sampling the results of quantum-mechanical experiments comes naturally to quantum computers and is believed to be hard for classical computers, making it a popular route toward quantum advantage. This raises the question of when a simplified classical representation of the quantum state can still produce accurate samples. Here we present an autoregressive algorithm that samples from the Pauli expectation values of a quantum state, with locally normalized probabilities that remain valid for approximate states. In particular, we prove that accurate representations of reduced states yield…
+
+## 13. Exploiting system geometry and spatial Markovianity to simulate quantum circuits
+
+- arXiv: `2612.06180v1`
+- Published: 2026-12-03 18:05 UTC
+- Authors: Manuel S. Rudolph, Zoë Holmes
+- Categories: quant-ph, physics.comp-ph
+- Links: [abs](https://arxiv.org/abs/2612.06180v1) | [pdf](https://arxiv.org/pdf/2612.06180v1)
+- Score: 1
+- Keyword hits: title=[] abstract=['entanglement']
+
+Quantum systems are generally hard to simulate, but physical structure can make them tractable. Low entanglement and low magic provide two familiar routes to efficient simulation but are not the only options. Here we exploit spatial Markovianity, the ability to predict missing correlations from nearby reduced density matrices, as a complementary resource. Our Markov cover methods evolve reduced states on overlapping patches and conditionally estimate the moments required by each gate. Conditional mutual information between Pauli measurement outcomes bounds the approximation error. Recent…
+
+## 14. An Out-of-Lamb-Dicke Optimization Scheme for Multi-Level Trapped-Ion Gates
+
+- arXiv: `2612.06039v1`
+- Published: 2026-12-03 16:41 UTC
+- Authors: Agustin Valdes Martinez, Kyle DeBry, Alexandra Plocki, Robert McConnell, Colin D. Bruzewicz, John Chiaverini et al.
+- Categories: quant-ph, physics.atom-ph
+- Links: [abs](https://arxiv.org/abs/2612.06039v1) | [pdf](https://arxiv.org/pdf/2612.06039v1)
+- Score: 1
+- Keyword hits: title=[] abstract=['trapped ions']
+
+Multi-level entangling gates, which entangle large manifolds of internal states of trapped ions, are an emerging tool for increasing the performance of a quantum system without increasing the number of ions. However, these gates are especially sensitive to breakdown of the Lamb-Dicke approximation, exhibiting large infidelities even in the absence of experimental noise. In this work, we present an efficient, fifth-order Magnus expansion scheme that finds pulse sequences minimizing this infidelity. We provide numerical results showing a two-order-of-magnitude infidelity reduction for certain…
+
+## 15. Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC
+
+- arXiv: `2612.05937v1`
+- Published: 2026-12-03 15:40 UTC
+- Authors: Alexander Knapen, Yuewen Hou, Michael J. Keiser, Chad Rigetti, Gokul Subramanian Ravi
+- Categories: quant-ph, cs.AR, cs.ET
+- Links: [abs](https://arxiv.org/abs/2612.05937v1) | [pdf](https://arxiv.org/pdf/2612.05937v1)
 - Score: 1
 - Keyword hits: title=[] abstract=['quantum computing']
 
-Efficient quantum circuit compilation is essential for both near-term and fault-tolerant quantum computing. However, existing compilers struggle to simultaneously achieve universality, scalability, and high optimization performance. Here, we present a quantum compilation algorithm LuWu based on the ZX-calculus, discovered through a human-AI collaboration. By operating directly in the ZX-calculus, the compiler guarantees exact equivalence without requiring circuit verification and applies universally to arbitrary quantum circuits. Its runtime scales nearly linearly with the number of qubits,…
+Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orchestrate real-time execution of complex programs over hundreds of thousands of qubits. In this regime, compilers and resource estimators have proven critical for uncovering optimizations and quantifying program execution costs. However, prior compilers focus on circuit optimization and scheduling, while it is unclear how best to lower circuits into an FTQC-tailored instruction set used by the classical host to drive execution on the quantum controller. Similarly,…
 
-## 8. An epsilon-framework analysis of the split-trust AY19 protocol
+## 16. From Steiner trees to exact maximum-likelihood decoding of the gross code: an explicit PEPS representation of bivariate bicycle codes and its applications
 
-- arXiv: `2612.04107v1`
-- Published: 2026-12-02 16:24 UTC
-- Authors: Ryan Parker, Daniel Shiu, Sophie Stevens
+- arXiv: `2612.05901v1`
+- Published: 2026-12-03 15:23 UTC
+- Authors: Chao Xu, Mingxin He, Yifei Wang, Yingfei Gu
 - Categories: quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.04107v1) | [pdf](https://arxiv.org/pdf/2612.04107v1)
+- Links: [abs](https://arxiv.org/abs/2612.05901v1) | [pdf](https://arxiv.org/pdf/2612.05901v1)
 - Score: 1
 - Keyword hits: title=[] abstract=['entanglement']
 
-We present a prepare-and-measure Quantum Key Distribution protocol, AY19, that establishes a shared secret between two receivers which is distributed using a transmitter. AY19 extends BB84 to an adversarial split-trust model. In this threat model, we consider two types of attacker: an adversary (external to the transmitter and receivers) with access to a universal quantum computer or an internal adversary (namely the transmitter) with access only to the prepared quantum states. We show that the protocol is secure if only one such adversary is present. This split-trust model enables a weaker…
+The code states of a topological quantum code can be written as a tensor network on its Tanner graph. For the toric code, this network is already a projected entangled-pair state (PEPS), with one tensor per unit cell that is joined only to its nearest neighbors. For bivariate bicycle (BB) codes, candidates for quantum memories with a high encoding rate, it is not, because their checks reach several cells away. Here we construct an explicit PEPS, the Steiner PEPS, for the logical computational basis states of every BB code. Its tensor is read off from the two polynomials that define the code…
 
-## 9. Classical reproduction of quantum advantage experiments on thermalizing many-body dynamics
+## 17. Leggett inequality is violated by a two-qubit pure state if and only if its concurrence is larger than 0.8960
 
-- arXiv: `2612.04039v1`
-- Published: 2026-12-02 15:45 UTC
-- Authors: Youkang Wang, Xiao-Yong Wei, Qing Li
+- arXiv: `2612.05841v1`
+- Published: 2026-12-03 14:49 UTC
+- Authors: Ji-Chong Yang, Yu Shi
 - Categories: quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.04039v1) | [pdf](https://arxiv.org/pdf/2612.04039v1)
+- Links: [abs](https://arxiv.org/abs/2612.05841v1) | [pdf](https://arxiv.org/pdf/2612.05841v1)
 - Score: 1
 - Keyword hits: title=[] abstract=['entanglement']
 
-A recent experiment on an IBM superconducting processor drove a Floquet Ising magnet on 51 and 74 qubits and, with error mitigation, measured its magnetization to percent-level precision, together with spin correlators, in a regime where leading classical simulations fail: tensor networks do not converge, and sparse Pauli-path simulations on the Fugaku supercomputer remain truncation dependent. The result was posted as a challenge to classical methods on the Quantum Advantage Tracker. These methods compute the time-evolved quantum state or the time-evolved observable, whose entanglement and…
+It is well known that any nonzero entanglement of a two-qubit pure state enables a violation of the Bell or Clauser-Horne-Shimony-Holt inequality, as a consequence of local realism. In contrast, the relation between entanglement and the violation of Leggett inequality, as a consequence of crypto-nonlocal realism, has not been clear. For arbitrary two-qubit pure states, we show that merely nonzero entanglement is insufficient for Leggett inequality violation, rather, no violation is possible unless the concurrence exceeds a finite threshold $C_0 = -1 + \frac{2}π\sqrt{π^2 - 1} \approx 0.896$.…
 
-## 10. QSCI-Seeded DMRG: Initializing Density Matrix Renormalization Group Calculations with Quantum-Selected Configuration Interaction Wave Functions
+## 18. Probing SU($N$) Correlations through Lie-Algebraic Noise Spectroscopy
 
-- arXiv: `2612.03802v1`
-- Published: 2026-12-02 13:16 UTC
-- Authors: Yuya O. Nakagawa, Soichiro Nishio, Wataru Mizukami
-- Categories: physics.chem-ph, cond-mat.str-el, quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.03802v1) | [pdf](https://arxiv.org/pdf/2612.03802v1)
+- arXiv: `2612.05827v1`
+- Published: 2026-12-03 14:41 UTC
+- Authors: I. K. Kominis
+- Categories: quant-ph, physics.atom-ph
+- Links: [abs](https://arxiv.org/abs/2612.05827v1) | [pdf](https://arxiv.org/pdf/2612.05827v1)
+- Score: 1
+- Keyword hits: title=[] abstract=['entanglement']
+
+A conserved collective observable seems blind to the interaction that conserves it. Yet in alkali vapors, spin-exchange collisions conserving the total spin shape its noise by moving spin between oppositely precessing hyperfine manifolds. We generalize this mechanism to Lie algebras, turning the noise of conserved charges into a spectrometer of interactions and correlations. For SU($N\ge3$), antisymmetric pairs produce a distinct line, absent for spin-$1/2$, whose weight reveals pair correlations and entanglement nondestructively. We propose a test in ultracold $^{173}$Yb.
+
+## 19. Frontier-orbital initial states in sample-based quantum diagonalization: electron-pair breaking and reference switching in open-shell reduction steps
+
+- arXiv: `2612.05710v1`
+- Published: 2026-12-03 13:51 UTC
+- Authors: Doyeol, Ahn
+- Categories: quant-ph, physics.chem-ph
+- Links: [abs](https://arxiv.org/abs/2612.05710v1) | [pdf](https://arxiv.org/pdf/2612.05710v1)
+- Score: 1
+- Keyword hits: title=[] abstract=['krylov']
+
+Sample-based quantum diagonalization (SQD) and its Krylov extension build a subspace from configurations sampled on a quantum device. The result depends at once on the initial state, the active space and the device, and a single energy separates none of them. A correlated initial state built from frontier orbitals costs more to prepare than a single determinant, and it has not been clear when that cost is repaid. We show that the answer is decided by whether the single-determinant reference is degraded along the reaction coordinate, and that two mechanisms degrade it: the breaking of an…
+
+## 20. Stabilizer tensor networks: advantages and limitations
+
+- arXiv: `2612.05603v1`
+- Published: 2026-12-03 12:47 UTC
+- Authors: Yuguo Shao, Zhenyu Chen, Yimin Lu, Song Cheng, Zi-Wen Liu
+- Categories: quant-ph, cond-mat.str-el
+- Links: [abs](https://arxiv.org/abs/2612.05603v1) | [pdf](https://arxiv.org/pdf/2612.05603v1)
+- Score: 1
+- Keyword hits: title=[] abstract=['entanglement']
+
+Stabilizer tensor networks (STNs), such as the widely studied Clifford-augmented matrix product states (CAMPS), combine Clifford optimization with tensor network compression to efficiently represent many-body quantum states. Here, we introduce the nonstabilizer entanglement width (NsEW), based on which we develop a systematic theory for characterizing the optimal bond dimension of STN representations on a rigorous resource-theoretic footing, establishing tractable lower and upper bounds in terms of stabilizer Rényi entropies and nullity. Through applications to a range of models of interest…
+
+## 21. G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance
+
+- arXiv: `2612.05442v1`
+- Published: 2026-12-03 10:38 UTC
+- Authors: Yumi Lee, Seungyeon Rhee, Gyuri Byun, Jang-Hwan Choi
+- Categories: cs.AI
+- Links: [abs](https://arxiv.org/abs/2612.05442v1) | [pdf](https://arxiv.org/pdf/2612.05442v1)
+- Score: 1
+- Keyword hits: title=[] abstract=['entanglement']
+
+Recent multimodal approaches have incorporated textual information into time-series forecasting. However, most existing methods either use text as prompts or simply fuse it with time-series representations, implicitly assuming that all textual information is equally informative. We hypothesize that the usefulness of textual information depends on its semantic role and that different narratives should therefore be modeled differently during the forecasting process. Text may be redundant when historical observations are already sufficient, while noisy textual information may even degrade…
+
+## 22. Quantum Best Arm Identification with Limited Round of Adaptivity: Lower Bounds and Algorithms
+
+- arXiv: `2612.05168v1`
+- Published: 2026-12-03 07:44 UTC
+- Authors: Haoran Li, Chen Wang, Xuchuang Wang
+- Categories: cs.LG, quant-ph
+- Links: [abs](https://arxiv.org/abs/2612.05168v1) | [pdf](https://arxiv.org/pdf/2612.05168v1)
 - Score: 1
 - Keyword hits: title=[] abstract=['quantum computing']
 
-Quantum-selected configuration interaction (QSCI) is a promising method for applying noisy intermediate-scale quantum and early fault-tolerant quantum computing devices to quantum chemistry, but its accuracy on near-term hardware is often limited by noise, finite sampling, and the lack of clear guidelines for choosing effective input states. In this study, we propose QSCI-seeded DMRG, which uses a superposition of a random matrix product state and the QSCI wave function as the initial state of the density matrix renormalization group (DMRG), a powerful classical method for quantum chemistry.…
+Best arm identification, also known as pure exploration, is a fundamental problem in the multi-armed bandit (MAB) model. The problem has received attention from the quantum computing perspective, and recent quantum algorithms have achieved $O(n/Δ_{[2]})$ query complexity for identifying the best arm with high constant probability. Here, and throughout, we use $Δ_{[2]}$ to denote the mean reward gap between the best and second-best arms. Despite the quadratic speed-up in query complexity, all of these algorithms require $Ω(\log(1/Δ_{[2]}))$ or $Ω(\log n)$ adaptive rounds that switch between…
 
-## 11. Quantum camera for imaging many-body dynamics
+## 23. Tomography shows that the de Finetti hierarchy is complete for global inequality constraints
 
-- arXiv: `2612.03799v1`
-- Published: 2026-12-02 13:15 UTC
-- Authors: Atta ur Rahman, Ming-Xing Luo, Muhammad Noman, M. Y. Abd-Rabbou, Ao-Xiang Liu, Xue-Hao Yu et al.
-- Categories: quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.03799v1) | [pdf](https://arxiv.org/pdf/2612.03799v1)
+- arXiv: `2612.05103v1`
+- Published: 2026-12-03 06:54 UTC
+- Authors: Martin Plávala
+- Categories: math.OC, math-ph, quant-ph
+- Links: [abs](https://arxiv.org/abs/2612.05103v1) | [pdf](https://arxiv.org/pdf/2612.05103v1)
 - Score: 1
 - Keyword hits: title=[] abstract=['entanglement']
 
-Entanglement growth accompanies information spreading in isolated quantum systems, yet direct access to many-body entanglement remains experimentally demanding. Existing approaches often require bulk-wide measurements, multiple copies, or time-reversal/echo control. We introduce a quantum camera: an addressable boundary detector with two operationally distinct readout channels. In the weak-coupling imaging channel, detector-only calibration and a predefined $g^2$-collapse identify a controlled linear-response window in which reference-nulled detector patterns provide quantitative fingerprints…
-
-## 12. Approximate Haag duality is almost exact
-
-- arXiv: `2612.03617v1`
-- Published: 2026-12-02 11:03 UTC
-- Authors: Ruizhi Liu, Lauritz van Luijk, Pieter Naaijkens, Yoshiko Ogata, Alexander Stottmeister, Daniel Wallick et al.
-- Categories: math-ph, cond-mat.str-el, math.OA, quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.03617v1) | [pdf](https://arxiv.org/pdf/2612.03617v1)
-- Score: 1
-- Keyword hits: title=[] abstract=['entanglement']
-
-Haag duality (HD) is an essential ingredient for the rigorous study of topological order and large-scale entanglement properties of quantum spin systems in the infinite volume. It has been unclear for some time whether it is an invariant of two-dimensional gapped phases of matter. As a consequence, a weakened version called approximate Haag duality (AHD) has been introduced by Ogata. AHD is a phase property, but examples where AHD holds but HD fails have been missing. This leaves open whether AHD might already imply HD. We reformulate AHD in a simple way and show that it implies HD for almost…
-
-## 13. Construction of Higher-Dimensional Phase Flip and Dit-Phase Flip Channels
-
-- arXiv: `2612.03581v1`
-- Published: 2026-12-02 10:38 UTC
-- Authors: Yu-Xin Wu, Yuan-Hong Tao, Peng-Fei Ma, Ying-Huan Zhou, Yi-Wen Liu
-- Categories: quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.03581v1) | [pdf](https://arxiv.org/pdf/2612.03581v1)
-- Score: 1
-- Keyword hits: title=[] abstract=['entanglement']
-
-We develop higher-dimensional extensions of the qubit phase ip and bit-phase ip channels. The construction proceeds from the two-dimensional Pauli operations to explicit qutrit models and then to arbitrary qudit dimension. At the qutrit stage, three extension prescriptions are compared: retaining a unitary action on selected levels, using the diagonal and antisymmetric generators of the special unitary group, and assigning roots of unity together with cyclic shifts. These prescriptions give three phase ip families and three dit-phase ip families. A common Kraus formulation establishes trace…
-
-## 14. Exact and Efficient Quantum Circuits for Complex-Parameterized Fermionic Excitations
-
-- arXiv: `2612.03554v1`
-- Published: 2026-12-02 10:10 UTC
-- Authors: Moeko Harada, Haifeng Lang, Hiromichi Hayashi, Erik I. Tellgren, Takeshi Sato
-- Categories: quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.03554v1) | [pdf](https://arxiv.org/pdf/2612.03554v1)
-- Score: 1
-- Keyword hits: title=[] abstract=['vqe']
-
-Complex-valued Hamiltonians and wave functions arise naturally in quantum chemistry, particularly in the presence of external magnetic fields, spin--orbit coupling, and time-dependent dynamics. Their treatment on quantum computers requires quantum circuits capable of implementing complex-parameterized fermionic transformations. We present an exact circuit construction for individual exponentiated skew-Hermitian operators of the form $\mathcal{U}_A(τ)=\exp[τ\hat A-τ^*\hat A^\dagger]$, when a Hermitian operator $\hat N$ satisfying $[\hat N,\hat A]=\hat A$ exists. By writing $τ=θe^{iλ}$ in polar…
-
-## 15. A categorical harness for simultaneous end-to-end compilation of variational quantum programs
-
-- arXiv: `2612.03441v1`
-- Published: 2026-12-02 09:03 UTC
-- Authors: Ximo Wang, Xi Zhao, Rui Li, Shikun Zhang, Zheng Qin, Kai Kang et al.
-- Categories: quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.03441v1) | [pdf](https://arxiv.org/pdf/2612.03441v1)
-- Score: 1
-- Keyword hits: title=[] abstract=['quantum computing']
-
-Realizing large-scale fault-tolerant quantum computing hinges on quantum compilers to map abstract algorithms onto native physical hardware, yet existing compilation pipelines suffer from prohibitive compilation overheads, intricate hardware operations and degraded output fidelity, severely limiting their scalability. Choices made during gate decomposition and placement determine the routes and schedules available downstream. We represent a compiled program as a composition of maps between typed quantum-classical interfaces. Our categorical harness optimizes the composition against the task…
-
-## 16. Reinforcement Learning Framework for Discovering Maximally Entangled States
-
-- arXiv: `2612.03319v1`
-- Published: 2026-12-02 07:27 UTC
-- Authors: Sambhav Gupta, Udit Kandpal, Aradhika Paul, Athreya Shankar, Arul Lakshminarayan, Siddharth Dhomkar
-- Categories: quant-ph
-- Links: [abs](https://arxiv.org/abs/2612.03319v1) | [pdf](https://arxiv.org/pdf/2612.03319v1)
-- Score: 1
-- Keyword hits: title=[] abstract=['entanglement']
-
-Absolutely maximally entangled (AME) states exhibit maximal entanglement across every bipartition of a multipartite quantum system. However, establishing their existence and developing methods for their preparation remain challenging for systems with varying numbers of parties and local dimensions. We present a target-free reinforcement learning framework that builds quantum circuits, gate by gate, using a reward based on the number of maximally mixed reduced states of half the parties. With discrete gates we recover known AME states with up to nine parties and known qubit extremal…
+Hierarchies of linear and semidefinite programs are a standard tool for polynomial optimization problems in quantum information, from entanglement detection to the security of quantum key distribution. One of them, the de Finetti hierarchy, approximates such problems by looking for a state of one system and many copies of another, symmetric under permutations of the copies. Affine local constraints, which restrict one system on its own, are easy to include in such hierarchies, since they only change the set of states of that system. On the other hand, global constraints, which couple the two…
